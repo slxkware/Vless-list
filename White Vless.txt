@@ -1,9 +1,11 @@
 #profile-title: ❄️ WHITE - SLXKWARE ❄️
-#updated 24.12.2026 21:02.56 UTC +3
+#updated 25.12.2026 02:50.29 UTC +3
 #profile-update-interval: 2
 
-vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#🇺🇸 United States Charlottesville
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 The Netherlands Haarlem
-vless://db926f99-480c-4ae1-96d5-145570b01a93@66.90.90.164:443?type=xhttp&security=tls&encryption=none&sni=db926f99.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=android#🇷🇺 Russia Moscow
 vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#🇺🇸 United States Minkler
+vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&fp=android#🇷🇺 Russia Moscow
+vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#🇷🇺 Russia Troitskiy
+vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=android#🇷🇺 Russia Moscow
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#🇷🇺 Russia Moscow
+vless://a1c778c0-e423-44b0-9c4c-2bf890d25e79@78.159.240.243:10026?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=raw#🇩🇪 Germany Frankfurt am Main
