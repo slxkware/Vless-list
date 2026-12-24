@@ -1,9 +1,18 @@
 #profile-title: ❄️ WHITE - SLXKWARE ❄️
-#updated 23.12.2026 23:58.26 UTC +3
+#updated 24.12.2026 05:01.55 UTC +3
 #profile-update-interval: 2
 
+vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#🇺🇸 United States Charlottesville
 vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk&security=reality&sid=f98843107912e782&sni=www.cloudflare.com&type=raw#🇨🇦 Canada Toronto
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 The Netherlands Haarlem
-vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&allowInsecure=0&fp=ios#🇷🇺 Russia Moscow
-vless://3b90c5a6-31f9-45e7-bcc3-e875221810a6@185.149.240.133:443?type=xhttp&security=reality&pbk=R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4&sid=74442fccfc&sni=splcdn.sbp.vg&path=%2Ffiles&mode=packet-up&fp=chrome#🇷🇺 Russia St Petersburg
+vless://9449c892-2311-4027-904f-6e1d5d5cc5dd@189.74.106.100:443?flow=xtls-rprx-vision&security=reality&sni=api.kieselgarten.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#🇷🇺 Russia Moscow
+vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#🇫🇷 France Paris
+vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?encryption=none&flow=xtls-rprx-vision&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=raw#🇵🇱 Poland Warsaw
+vless://de31cdec-e392-4e93-a174-c505666a587a@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&allowInsecure=0&fp=edge#🇷🇺 Russia Moscow
+vless://a69b4ea1-0f62-432d-865f-71c39784a122@77.232.135.19:2090/?type=grpc&encryption=none&flow=&serviceName=grpc&sni=ads.x5.ru&security=reality&pbk=XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo&sid=927507c052769eee&fp=chrome#🇷🇺 Russia St Petersburg
+vless://ce8a8ed7-59ba-4e44-92a8-2bd5cab6d23d@188.225.81.176:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=max.ru&security=reality&pbk=Mn0DIMKW6zu0_D3E1qKO7xMlIVZvB-rqO_-f7Le2vAs&sid=428ef87fd47a3a32&fp=chrome#🇷🇺 Russia St Petersburg
+vless://cda6a573-7501-42c1-931f-39a861bc13d1@185.229.9.156:8444?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=testkknegr.online&type=raw#🇷🇺 Russia Moscow
+vless://12e533e2-acac-43f8-98b5-6e34bba02754@159.194.202.218:443?security=reality&flow=xtls-rprx-vision&pbk=YtyQhU1Eb6cKRO52glMLVIchpUTVfQvZqQ2z48-0pFM&sni=node3.stopstars.sbs&fp=firefox#🇷🇺 Russia St Petersburg
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.178.131:443?encryption=none&fp=firefox&mode=multi&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-06.maxcdn.cx&type=grpc#🇷🇺 Russia Moscow
 vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#🇺🇸 United States Minkler
+vless://ce8a8ed7-59ba-4e44-92a8-2bd5cab6d23d@194.55.239.87:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=ozon.ru&security=reality&pbk=Mn0DIMKW6zu0_D3E1qKO7xMlIVZvB-rqO_-f7Le2vAs&sid=428ef87fd47a3a32&fp=android#🇷🇺 Russia Moscow
