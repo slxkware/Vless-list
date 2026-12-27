@@ -1,6 +1,11 @@
 #profile-title: ❄️ WHITE - SLXKWARE ❄️
-#updated 27.12.2026 17:59.33 UTC +3
+#updated 27.12.2026 23:16.05 UTC +3
 #profile-update-interval: 2
 
 vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#🇺🇸 United States Charlottesville
+vless://9825355a-0ede-4a70-a85d-fbede272ff38@95.129.236.121:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2Fgateway%2Fv1%2Fws%2F0b9a45f442be0384dc7d896585f0f588&security=tls&sni=hub.victoriamet.net&type=ws#🇷🇺 Russia Rostov-on-Don
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#🇳🇱 The Netherlands Haarlem
+vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#🇺🇸 United States Minkler
+vless://70846b91-caf2-4372-ac6b-f767879dd3a9@82.202.176.138:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=api-01.maxcdn.cx&type=grpc#🇷🇺 Russia Moscow
+vless://3b93bc6d-77c0-44d1-9f8d-f56b0c16e032@82.202.176.137:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=api-11.maxcdn.lc&type=grpc#🇷🇺 Russia Moscow
+vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@sowt-analitics.me:443?type=ws&security=tls&sni=sowt-analitics.me&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9&host=sowt-analitics.me&fp=chrome#🇷🇺 Russia Rostov-on-Don
